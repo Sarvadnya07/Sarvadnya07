@@ -3,11 +3,11 @@
 
   <img src="./assets/banner.svg" width="100%" alt="Sarvadnya - AI and Systems Engineering"/>
 
-  # Sarvadnya Sonkambale
+  <h1>Sarvadnya Sonkambale</h1>
 
-  ### AI Engineering · Software Development · Systems Engineering
+  <h3>AI & Software Engineering Student · Systems Builder</h3>
 
-  **Building intelligent, secure and reliable software systems.**
+  <p><strong>Engineering intelligent, secure and reliable software systems.</strong></p>
 
   <p>
     <a href="https://github.com/Sarvadnya07">
@@ -31,29 +31,30 @@
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Computer Engineering diploma graduate currently pursuing a **B.E. in Artificial Intelligence & Data Science** at Savitribai Phule Pune University.
+I'm a Computer Engineering diploma graduate currently pursuing a **B.E. in Artificial Intelligence & Data Science** at **Savitribai Phule Pune University (SPPU)**.
 
 I'm interested in engineering intelligent applications, designing reliable backend systems, exploring cybersecurity, and building software that solves practical problems.
 
 My interests extend beyond application interfaces into the engineering behind complete systems — architecture, APIs, data flow, execution safety, testing, performance and deployment.
 
 - 🎓 **Degree:** B.E. Artificial Intelligence & Data Science
-- 🏛️ **University:** Savitribai Phule Pune University (SPPU)
+- 🏛️ **University:** Savitribai Phule Pune University
 - 📅 **Expected Graduation:** 2028
 - 📜 **Diploma:** Computer Engineering — 82.69%
-- 🤖 **Primary Interests:** AI Engineering, Machine Learning and Backend Development
-- 🔐 **Additional Interests:** Cybersecurity, Systems Engineering and Software Reliability
+- 🤖 **Primary Interests:** AI Engineering, Machine Learning and LLM Applications
+- ⚙️ **Engineering Interests:** Backend Development, Systems Engineering and Software Architecture
+- 🔐 **Additional Interest:** Cybersecurity and Application Security
 - 🎯 **Career Direction:** AI Engineering and Software Engineering
 
 > Build the system. Understand the system. Verify the system.
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-A selection of projects exploring AI applications, security engineering and full-stack system development.
+Projects exploring AI applications, developer tooling, security engineering and full-stack software development.
 
 <table>
 <tr>
@@ -61,71 +62,26 @@ A selection of projects exploring AI applications, security engineering and full
 
 ### 🤖 Sherly AI
 
-**Local AI Developer Orchestrator**
+**Voice-First Local Developer Orchestrator**
 
-A local-first AI developer workspace designed to connect natural language instructions with controlled local development workflows.
+A local-first AI developer workspace that connects natural language interaction with controlled development workflows.
 
-**Key engineering areas**
-- Deterministic command routing
-- Local LLM orchestration
-- Guarded command execution
-- Code patch previews and rollback
-- Diagnostics and workspace management
+**Engineering Highlights**
+- Deterministic command routing for known developer operations.
+- FastAPI REST and WebSocket backend.
+- Local model integration through Ollama.
+- Command allowlisting and guarded subprocess execution.
+- Human approval workflow for sensitive actions.
+- Session-bound, expiring and single-use approval tickets.
+- File change previews and backup/undo workflows.
 
 **Technology**
 
 `Python` `FastAPI` `React` `Vite` `SQLite` `Ollama`
 
+**Verification:** Repository CI workflow includes Python compilation, Ruff checks, package smoke testing, PyTest and frontend build steps.
+
 [Explore Repository →](https://github.com/Sarvadnya07/sherly)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ ZeroPhish
-
-**AI-Assisted Phishing Detection**
-
-A browser-focused phishing analysis engineering prototype integrating a Chrome extension, backend security services and a web dashboard.
-
-**Key engineering areas**
-- Browser-based email analysis
-- Deterministic phishing heuristics
-- Optional ML inference
-- AI-assisted contextual analysis
-- Security validation and risk analysis
-
-**Technology**
-
-`Python` `FastAPI` `Next.js` `Chrome MV3` `ML`
-
-**Status:** Engineering prototype under active development.
-
-[Explore Repository →](https://github.com/Sarvadnya07/ZeroPhish)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 HackTrack
-
-**Developer Opportunity Discovery Platform**
-
-A platform focused on discovering opportunities and organizing developer career workflows.
-
-**Key engineering areas**
-- Opportunity discovery
-- Career tracking
-- Recommendation workflows
-- Browser-based data collection
-- Full-stack platform architecture
-
-**Technology**
-
-`Python` `FastAPI` `Next.js` `PostgreSQL`
-
-[Explore Repository →](https://github.com/Sarvadnya07/HackTrack)
 
 </td>
 <td width="50%" valign="top">
@@ -134,20 +90,77 @@ A platform focused on discovering opportunities and organizing developer career 
 
 **AI-Powered Technical Co-Founder**
 
-An AI-powered application designed to help evaluate software ideas and transform them into structured technical plans.
+An AI-powered platform designed to help transform software ideas into structured technical evaluations and product plans.
 
-**Key engineering areas**
-- Multi-provider AI orchestration
-- Technical feasibility analysis
-- Architecture generation
-- Technology recommendations
-- Project roadmap generation
+**Engineering Highlights**
+- Project and idea management APIs.
+- Evaluation workflows and evaluation history.
+- Roadmap and milestone management endpoints.
+- Provider-adapter architecture for multiple AI services.
+- Evidence-aware research and grounded analysis pipeline.
+- PostgreSQL persistence with SQLAlchemy and Alembic migrations.
 
 **Technology**
 
-`Python` `FastAPI` `TypeScript` `Next.js` `PostgreSQL`
+`Python` `FastAPI` `Next.js` `TypeScript` `PostgreSQL` `Turborepo`
+
+**Verification:** Repository CI workflow defines database migration checks, backend tests, frontend type checking, Vitest and production build steps.
 
 [Explore Repository →](https://github.com/Sarvadnya07/IdeaGPT)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🛡️ ZeroPhish
+
+**AI-Assisted Phishing Detection**
+
+A browser-focused phishing analysis engineering prototype designed to help investigate suspicious Gmail messages.
+
+**Engineering Highlights**
+- Chrome Extension using Manifest V3.
+- FastAPI gateway for scan orchestration.
+- Server-authoritative Tier 1 heuristic analysis.
+- Tier 2 email, sender, link and domain analysis.
+- Optional DistilBERT-based email model inference.
+- Optional provider-based Tier 3 contextual AI analysis.
+- Risk fusion and scan result handling.
+
+**Technology**
+
+`Python` `FastAPI` `Next.js` `Chrome MV3` `PyTorch` `Machine Learning`
+
+**Project Status:** Engineering prototype under active development. Optional AI and ML capabilities depend on model availability and provider configuration. Attachment analysis is static triage, not a dynamic malware sandbox.
+
+[Explore Repository →](https://github.com/Sarvadnya07/ZeroPhish)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧩 HackTrack
+
+**Developer Opportunity Discovery Platform**
+
+An early-stage platform focused on discovering developer opportunities and organizing career-related workflows.
+
+**Engineering Highlights**
+- FastAPI backend application.
+- User registration and login endpoints.
+- JWT-based authentication flow.
+- Event listing with pagination and filtering.
+- Event and opportunity data models.
+- Early recommendation and career-assistance workflows.
+
+**Technology**
+
+`Python` `FastAPI` `Next.js` `PostgreSQL` `JWT` `SQLAlchemy`
+
+**Project Status:** Prototype. The current recommendation and AI chat routes contain mock responses; event-save persistence and other modules require further implementation.
+
+[Explore Repository →](https://github.com/Sarvadnya07/HackTrack)
 
 </td>
 </tr>
@@ -155,7 +168,31 @@ An AI-powered application designed to help evaluate software ideas and transform
 
 ---
 
-## Technical Skills
+## 🔬 Engineering Work & Verification
+
+I focus on understanding not only whether a feature exists, but also how it is implemented, validated and maintained.
+
+| Area | Engineering Approach |
+|---|---|
+| Architecture | Modular components, API boundaries and separation of concerns |
+| AI Integration | Provider abstractions, model orchestration and evidence-aware outputs |
+| Security | Input validation, execution controls and explicit trust boundaries |
+| Reliability | Failure handling, state management and recovery workflows |
+| Testing | Automated tests, static analysis and build verification |
+| Delivery | CI workflows, reproducible setup and deployment preparation |
+
+### Repository Engineering Practices
+
+- **Sherly AI:** Command allowlisting, `shlex` argument parsing, `shell=False`, approval ownership and execution controls.
+- **IdeaGPT:** Provider abstraction, database migrations, evaluation workflows and evidence-aware research.
+- **ZeroPhish:** Server-authoritative detection, optional model inference, SSRF-aware URL analysis and layered risk assessment.
+- **HackTrack:** Authentication and event APIs, with mock and incomplete modules identified separately.
+
+*CI workflow definitions and implementation code are present in the repositories. Their presence does not imply that every workflow currently passes or that every feature is production-ready.*
+
+---
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
@@ -172,6 +209,7 @@ An AI-powered application designed to help evaluate software ideas and transform
 - LLM API integration and orchestration
 - Local model inference
 - Retrieval-Augmented Generation fundamentals
+- Machine Learning and NLP fundamentals
 - REST API development
 - WebSocket and Server-Sent Events
 - Full-stack application development
@@ -198,37 +236,55 @@ An AI-powered application designed to help evaluate software ideas and transform
 - Static analysis and code quality
 - Deployment and reliability workflows
 
+*Technology icons represent technologies used across my projects and learning. They are not intended as proficiency certifications.*
+
 ---
 
-## Engineering Philosophy
+## 🧠 Engineering Philosophy
 
 I believe good software engineering is more than making an application work.
 
 | Principle | Approach |
 |---|---|
-| Architecture | Design clear boundaries and maintainable components. |
-| Security | Treat inputs, execution and external dependencies as trust boundaries. |
-| Reliability | Handle failures, validate assumptions and test critical paths. |
-| Quality | Prefer readable, testable and maintainable implementations. |
-| Delivery | Use repeatable builds, automation and verification. |
+| Architecture | Build modular systems with clear responsibilities and boundaries. |
+| Security | Treat inputs, external dependencies and execution as trust boundaries. |
+| Controlled Automation | Keep sensitive operations observable and require approval where appropriate. |
+| Reliability | Handle failures explicitly and validate important assumptions. |
+| Quality | Prefer maintainable, testable and understandable implementations. |
+| Evidence | Distinguish implemented, optional, mocked, planned and unverified functionality. |
 
 ---
 
-## Current Focus
+## 🎯 Current Focus
 
-I'm continuously developing my understanding and practical experience in:
+I'm continuously developing my practical knowledge across three engineering pillars:
 
-- **Agentic AI:** Tool orchestration, execution controls and autonomous workflows.
-- **LLM Engineering:** Model integration, RAG and evaluation.
-- **Cybersecurity:** Application security, threat analysis and secure execution.
-- **Backend Engineering:** API architecture, persistence and reliability.
-- **Systems Engineering:** Operating systems, automation and infrastructure.
+### 1. AI Engineering
+- Large Language Model applications
+- Agent and tool orchestration
+- Retrieval-Augmented Generation
+- Model integration and evaluation
+- Evidence-grounded AI systems
+
+### 2. Backend & Systems Engineering
+- API architecture and service design
+- Database design and persistence
+- Operating systems and system internals
+- Automation and execution workflows
+- Reliability and performance fundamentals
+
+### 3. Security Engineering
+- Application security
+- Secure software development
+- Threat analysis and defensive security
+- Input validation and execution safety
+- Security-focused system architecture
 
 ---
 
-## Connect With Me
+## 🤝 Connect With Me
 
-I'm interested in collaborating on meaningful engineering projects, learning from experienced developers and exploring internship opportunities.
+I'm interested in collaborating on meaningful engineering projects, learning from experienced developers and exploring AI engineering and software engineering internship opportunities.
 
 <p align="center">
   <a href="mailto:sarvadnyasonkambale0@gmail.com">
