@@ -1,19 +1,13 @@
 
-<!--
-  GitHub Profile README
-  Repository: Sarvadnya07/Sarvadnya07
-  Replace only after reviewing the complete draft.
--->
-
 <div align="center">
 
   <img src="./assets/banner.svg" width="100%" alt="Sarvadnya - AI and Systems Engineering"/>
 
   # Sarvadnya Sonkambale
 
-  ### AI Engineer · Systems Developer · Software Engineer
+  ### AI Engineering · Software Development · Systems Engineering
 
-  **Engineering intelligent, secure and reliable software systems.**
+  **Building intelligent, secure and reliable software systems.**
 
   <p>
     <a href="https://github.com/Sarvadnya07">
@@ -39,18 +33,19 @@
 
 ## About Me
 
-I'm a Computer Engineering diploma graduate currently pursuing a **B.E. in Artificial Intelligence & Data Science**.
+I'm a Computer Engineering diploma graduate currently pursuing a **B.E. in Artificial Intelligence & Data Science** at Savitribai Phule Pune University.
 
-I enjoy designing and developing software systems that solve practical problems, with particular interests in AI infrastructure, backend engineering, application security and developer productivity.
+I'm interested in engineering intelligent applications, designing reliable backend systems, exploring cybersecurity, and building software that solves practical problems.
 
-Rather than focusing only on application interfaces, I explore the engineering behind complete systems — architecture, APIs, data flow, execution safety, testing and deployment.
+My interests extend beyond application interfaces into the engineering behind complete systems — architecture, APIs, data flow, execution safety, testing, performance and deployment.
 
-- 🎓 **Education:** B.E. Artificial Intelligence & Data Science
-- 🏛️ **University:** Savitribai Phule Pune University
+- 🎓 **Degree:** B.E. Artificial Intelligence & Data Science
+- 🏛️ **University:** Savitribai Phule Pune University (SPPU)
 - 📅 **Expected Graduation:** 2028
 - 📜 **Diploma:** Computer Engineering — 82.69%
-- 💻 **Primary Interests:** AI Engineering, Backend Development, Systems Engineering and Cybersecurity
-- 🎯 **Career Goal:** AI Engineering / Software Engineering Internship
+- 🤖 **Primary Interests:** AI Engineering, Machine Learning and Backend Development
+- 🔐 **Additional Interests:** Cybersecurity, Systems Engineering and Software Reliability
+- 🎯 **Career Direction:** AI Engineering and Software Engineering
 
 > Build the system. Understand the system. Verify the system.
 
@@ -68,7 +63,7 @@ A selection of projects exploring AI applications, security engineering and full
 
 **Local AI Developer Orchestrator**
 
-A desktop-oriented AI developer assistant designed to connect natural language instructions with controlled local development workflows.
+A local-first AI developer workspace designed to connect natural language instructions with controlled local development workflows.
 
 **Key engineering areas**
 - Deterministic command routing
@@ -78,6 +73,7 @@ A desktop-oriented AI developer assistant designed to connect natural language i
 - Diagnostics and workspace management
 
 **Technology**
+
 `Python` `FastAPI` `React` `Vite` `SQLite` `Ollama`
 
 [Explore Repository →](https://github.com/Sarvadnya07/sherly)
@@ -89,17 +85,20 @@ A desktop-oriented AI developer assistant designed to connect natural language i
 
 **AI-Assisted Phishing Detection**
 
-A browser-focused phishing analysis system integrating a Chrome extension, backend security services and a web dashboard.
+A browser-focused phishing analysis engineering prototype integrating a Chrome extension, backend security services and a web dashboard.
 
 **Key engineering areas**
 - Browser-based email analysis
 - Deterministic phishing heuristics
 - Optional ML inference
 - AI-assisted contextual analysis
-- Security validation and risk fusion
+- Security validation and risk analysis
 
 **Technology**
+
 `Python` `FastAPI` `Next.js` `Chrome MV3` `ML`
+
+**Status:** Engineering prototype under active development.
 
 [Explore Repository →](https://github.com/Sarvadnya07/ZeroPhish)
 
@@ -113,7 +112,7 @@ A browser-focused phishing analysis system integrating a Chrome extension, backe
 
 **Developer Opportunity Discovery Platform**
 
-A platform concept for discovering opportunities and organizing developer career workflows.
+A platform focused on discovering opportunities and organizing developer career workflows.
 
 **Key engineering areas**
 - Opportunity discovery
@@ -123,6 +122,7 @@ A platform concept for discovering opportunities and organizing developer career
 - Full-stack platform architecture
 
 **Technology**
+
 `Python` `FastAPI` `Next.js` `PostgreSQL`
 
 [Explore Repository →](https://github.com/Sarvadnya07/HackTrack)
@@ -134,7 +134,7 @@ A platform concept for discovering opportunities and organizing developer career
 
 **AI-Powered Technical Co-Founder**
 
-An AI application designed to help evaluate software ideas and transform them into structured technical plans.
+An AI-powered application designed to help evaluate software ideas and transform them into structured technical plans.
 
 **Key engineering areas**
 - Multi-provider AI orchestration
@@ -144,6 +144,7 @@ An AI application designed to help evaluate software ideas and transform them in
 - Project roadmap generation
 
 **Technology**
+
 `Python` `FastAPI` `TypeScript` `Next.js` `PostgreSQL`
 
 [Explore Repository →](https://github.com/Sarvadnya07/IdeaGPT)
