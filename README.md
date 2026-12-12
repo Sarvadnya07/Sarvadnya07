@@ -1,98 +1,152 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="AI systems engineering banner"/>
-</p>
 
-<h1 align="center">Sarvadnya Sonkambale</h1>
+<!--
+  GitHub Profile README
+  Repository: Sarvadnya07/Sarvadnya07
+  Replace only after reviewing the complete draft.
+-->
 
-<p align="center">
-  <strong>AI Engineer • Systems Builder • Full-Stack Developer</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <strong>🟢 Open to Internships · AI / Full-Stack Engineering</strong>
-</p>
+  <img src="./assets/banner.svg" width="100%" alt="Sarvadnya - AI and Systems Engineering"/>
 
-<p align="center">
-  Building practical AI systems across <strong>LLM infrastructure, secure automation, backend engineering, and developer tooling</strong>.
-</p>
+  # Sarvadnya Sonkambale
 
-<p align="center">
-  <a href="mailto:sarvadnyasonkambale0@gmail.com"><img height="30" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/Sarvadnya07"><img height="30" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;&nbsp;
-  <a href="https://sarvadnya-portfolio.vercel.app/"><img height="30" src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-</p>
+  ### AI Engineer · Systems Developer · Software Engineer
+
+  **Engineering intelligent, secure and reliable software systems.**
+
+  <p>
+    <a href="https://github.com/Sarvadnya07">
+      <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub"/>
+    </a>
+    <a href="https://sarvadnya-portfolio.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
+    </a>
+    <a href="mailto:sarvadnyasonkambale0@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Focus-AI%20Engineering-7C3AED?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Focus-Backend%20Systems-0891B2?style=flat-square"/>
+    <img src="https://img.shields.io/badge/Focus-Security-059669?style=flat-square"/>
+  </p>
+
+</div>
 
 ---
 
-## About
+## About Me
 
-I am a Computer Engineering graduate and **B.E. Artificial Intelligence & Data Science** student focused on building software that is understandable, testable, secure, and useful.
+I'm a Computer Engineering diploma graduate currently pursuing a **B.E. in Artificial Intelligence & Data Science**.
 
-- 🎓 B.E. Artificial Intelligence & Data Science — Class of 2028
-- 📜 Diploma in Computer Engineering — **82.69%**
-- 🔧 Focus: **AI/LLM systems, secure automation, developer tools, backend engineering, and systems design**
+I enjoy designing and developing software systems that solve practical problems, with particular interests in AI infrastructure, backend engineering, application security and developer productivity.
 
-> **Build the system. Understand the system. Verify the system.**
+Rather than focusing only on application interfaces, I explore the engineering behind complete systems — architecture, APIs, data flow, execution safety, testing and deployment.
+
+- 🎓 **Education:** B.E. Artificial Intelligence & Data Science
+- 🏛️ **University:** Savitribai Phule Pune University
+- 📅 **Expected Graduation:** 2028
+- 📜 **Diploma:** Computer Engineering — 82.69%
+- 💻 **Primary Interests:** AI Engineering, Backend Development, Systems Engineering and Cybersecurity
+- 🎯 **Career Goal:** AI Engineering / Software Engineering Internship
+
+> Build the system. Understand the system. Verify the system.
 
 ---
 
-## Flagship Projects
+## Featured Projects
+
+A selection of projects exploring AI applications, security engineering and full-stack system development.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🤖 Sherly AI
-**Voice-first local developer orchestrator**
 
-Desktop AI copilot with voice/text input, deterministic routing, guarded execution, diagnostics, patch previews, rollback, and local Ollama models.
+**Local AI Developer Orchestrator**
 
-**Signal:** secure execution • deterministic routing • rollback workflows  
-**Stack:** Python • FastAPI • WebSockets • Ollama • React/Vite • SQLite
+A desktop-oriented AI developer assistant designed to connect natural language instructions with controlled local development workflows.
 
-[Repository →](https://github.com/Sarvadnya07/sherly)
+**Key engineering areas**
+- Deterministic command routing
+- Local LLM orchestration
+- Guarded command execution
+- Code patch previews and rollback
+- Diagnostics and workspace management
+
+**Technology**
+`Python` `FastAPI` `React` `Vite` `SQLite` `Ollama`
+
+[Explore Repository →](https://github.com/Sarvadnya07/sherly)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛡️ ZeroPhish
-**AI-powered phishing detection for Gmail**
 
-Three-part security system spanning Chrome MV3, FastAPI services, and a Next.js dashboard with heuristics, metadata/ML checks, Gemini reasoning, and SSE telemetry.
+**AI-Assisted Phishing Detection**
 
-**Signal:** layered detection • security controls • real-time analysis  
-**Stack:** Python • FastAPI • Next.js • Gemini • Redis • Chrome MV3
+A browser-focused phishing analysis system integrating a Chrome extension, backend security services and a web dashboard.
 
-[Repository →](https://github.com/Sarvadnya07/ZeroPhish)
+**Key engineering areas**
+- Browser-based email analysis
+- Deterministic phishing heuristics
+- Optional ML inference
+- AI-assisted contextual analysis
+- Security validation and risk fusion
+
+**Technology**
+`Python` `FastAPI` `Next.js` `Chrome MV3` `ML`
+
+[Explore Repository →](https://github.com/Sarvadnya07/ZeroPhish)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-
 ### 🧩 HackTrack
-**Developer opportunity discovery platform**
 
-Platform for opportunity discovery, career tracking, project collaboration, skill mapping, recommendations, and browser-based opportunity collection.
+**Developer Opportunity Discovery Platform**
 
-**Signal:** platform architecture • recommendations • data workflows  
-**Stack:** FastAPI • Next.js • PostgreSQL • scraping
+A platform concept for discovering opportunities and organizing developer career workflows.
 
-[Repository →](https://github.com/Sarvadnya07/HackTrack)
+**Key engineering areas**
+- Opportunity discovery
+- Career tracking
+- Recommendation workflows
+- Browser-based data collection
+- Full-stack platform architecture
+
+**Technology**
+`Python` `FastAPI` `Next.js` `PostgreSQL`
+
+[Explore Repository →](https://github.com/Sarvadnya07/HackTrack)
 
 </td>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 💡 IdeaGPT
-**AI technical co-founder**
 
-AI SaaS for idea analysis, feasibility evaluation, architecture planning, roadmap generation, and technology recommendations across multiple AI providers.
+**AI-Powered Technical Co-Founder**
 
-**Signal:** multi-provider orchestration • structured outputs • architecture planning  
-**Stack:** Next.js • FastAPI • TypeScript • PostgreSQL • Turborepo
+An AI application designed to help evaluate software ideas and transform them into structured technical plans.
 
-[Repository →](https://github.com/Sarvadnya07/IdeaGPT)
+**Key engineering areas**
+- Multi-provider AI orchestration
+- Technical feasibility analysis
+- Architecture generation
+- Technology recommendations
+- Project roadmap generation
+
+**Technology**
+`Python` `FastAPI` `TypeScript` `Next.js` `PostgreSQL`
+
+[Explore Repository →](https://github.com/Sarvadnya07/IdeaGPT)
 
 </td>
 </tr>
@@ -100,60 +154,99 @@ AI SaaS for idea analysis, feasibility evaluation, architecture planning, roadma
 
 ---
 
-## Engineering Evidence
+## Technical Skills
 
-I focus on the engineering layers that make AI systems dependable in practice.
+### Programming Languages
 
-| Area | Evidence |
-|---|---|
-| **Architecture** | module boundaries • layered design • typed contracts • trust boundaries |
-| **Security** | input validation • SSRF defenses • guarded execution • secret hygiene |
-| **Quality** | regression & integration tests • failure-mode coverage • type/build checks |
-| **Delivery** | CI/CD gates • linting • static analysis • security checks • reliability workflows |
+<p>
+  <img src="https://skillicons.dev/icons?i=python,ts,java,rust,dart,cpp,sql" alt="Programming languages"/>
+</p>
+
+### AI & Application Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,tailwind,flutter" alt="Application technologies"/>
+</p>
+
+- LLM API integration and orchestration
+- Local model inference
+- Retrieval-Augmented Generation fundamentals
+- REST API development
+- WebSocket and Server-Sent Events
+- Full-stack application development
+
+### Databases & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,docker,linux,git,githubactions" alt="Infrastructure technologies"/>
+</p>
+
+- PostgreSQL and SQLite
+- Redis
+- Docker and Linux
+- Git and GitHub
+- GitHub Actions and CI/CD fundamentals
+
+### Engineering Practices
+
+- Modular architecture and separation of concerns
+- API design and validation
+- Authentication and authorization fundamentals
+- Secure input handling
+- Automated testing and debugging
+- Static analysis and code quality
+- Deployment and reliability workflows
 
 ---
 
-## Core Stack
+## Engineering Philosophy
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,rust,dart,react,nextjs,tailwind,fastapi,postgres,sqlite,redis,docker,linux,git,githubactions&perline=8" alt="Core technology stack"/>
-</p>
+I believe good software engineering is more than making an application work.
 
-| Domain | Core technologies |
+| Principle | Approach |
 |---|---|
-| **Languages** | Python • TypeScript • Rust • Dart • SQL |
-| **AI / LLM** | LLM APIs • local inference • RAG • orchestration • evaluation |
-| **Backend** | FastAPI • REST • WebSockets • SSE • PostgreSQL • Redis |
-| **Frontend** | React • Next.js • Tailwind CSS • Flutter |
-| **Systems** | Tauri • Linux • SQLite • Docker |
-| **Engineering** | Git • GitHub Actions • testing • static analysis • CI/CD |
-
----
-
-## GitHub Activity
-
-<p align="center">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=Sarvadnya07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sarvadnya07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sarvadnya07&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-</p>
+| Architecture | Design clear boundaries and maintainable components. |
+| Security | Treat inputs, execution and external dependencies as trust boundaries. |
+| Reliability | Handle failures, validate assumptions and test critical paths. |
+| Quality | Prefer readable, testable and maintainable implementations. |
+| Delivery | Use repeatable builds, automation and verification. |
 
 ---
 
 ## Current Focus
 
-**Agentic AI** · **Secure local AI** · **Developer automation** · **Backend reliability** · **Applied ML** · **Systems engineering**
+I'm continuously developing my understanding and practical experience in:
+
+- **Agentic AI:** Tool orchestration, execution controls and autonomous workflows.
+- **LLM Engineering:** Model integration, RAG and evaluation.
+- **Cybersecurity:** Application security, threat analysis and secure execution.
+- **Backend Engineering:** API architecture, persistence and reliability.
+- **Systems Engineering:** Operating systems, automation and infrastructure.
 
 ---
 
-## Contact
+## Connect With Me
 
-**Email:** [sarvadnyasonkambale0@gmail.com](mailto:sarvadnyasonkambale0@gmail.com)  
-**GitHub:** [github.com/Sarvadnya07](https://github.com/Sarvadnya07)
+I'm interested in collaborating on meaningful engineering projects, learning from experienced developers and exploring internship opportunities.
 
 <p align="center">
-  <strong>Build systems that can be trusted.</strong>
+  <a href="mailto:sarvadnyasonkambale0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sarvadnya07">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://sarvadnya-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
 </p>
+
+---
+
+<div align="center">
+
+  **Building systems. Solving problems. Engineering what matters.**
+
+  <sub>Thanks for visiting my profile!</sub>
+
+</div>
